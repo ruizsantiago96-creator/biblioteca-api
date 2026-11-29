@@ -30,3 +30,20 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Variables de entorno y configuración local
+.env
+.env.*
+!.env.example
+!.env.*.example
+application-local.properties
+application-local.yml
+application-local.yaml
+
+# Claves privadas y almacenes de claves locales
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.pem
